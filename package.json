@@ -2,10 +2,10 @@
   "name": "Scrim-s04qir6",
   "description": "https://scrimba.com/learn-react-router-c06/~04e/s0qqvmvka8/head",
   "scripts": {
-    "start": "vite",
+    "start": "vite preview --host 0.0.0.0 --port $PORT",
     "dev": "vite",
     "build": "vite build",
-    "preview": "vite preview"
+    "preview": "vite preview --host 0.0.0.0 --port $PORT"
   },
   "dependencies": {
     "firebase": "^12.13.0",
